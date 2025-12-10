@@ -1,0 +1,71 @@
+{
+  "queue": "5.1",
+  "address": "с. Софіївська Борщагівка, вул. Соборна, 25",
+  "lastUpdate": "10.12.2025 21:09",
+  "today": {
+    "date": "11.12.25",
+    "slots": [
+      {
+        "hour": 1,
+        "type": "full"
+      },
+      {
+        "hour": 2,
+        "type": "full"
+      },
+      {
+        "hour": 3,
+        "type": "first-half"
+      },
+      {
+        "hour": 7,
+        "type": "full"
+      },
+      {
+        "hour": 8,
+        "type": "full"
+      },
+      {
+        "hour": 9,
+        "type": "full"
+      },
+      {
+        "hour": 10,
+        "type": "full"
+      },
+      {
+        "hour": 11,
+        "type": "full"
+      },
+      {
+        "hour": 12,
+        "type": "full"
+      },
+      {
+        "hour": 13,
+        "type": "full"
+      },
+      {
+        "hour": 17,
+        "type": "second-half"
+      },
+      {
+        "hour": 18,
+        "type": "full"
+      },
+      {
+        "hour": 19,
+        "type": "full"
+      },
+      {
+        "hour": 20,
+        "type": "full"
+      }
+    ]
+  },
+  "tomorrow": {
+    "date": "12.12.25",
+    "slots": []
+  },
+  "scrapedAt": "11.12.2025, 00:28:56"
+}
